@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext" class="text-break">
-Class TSqlParser.Query_specificationContext  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93299"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class TSqlParser.Query_specificationContext</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93299"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -277,11 +284,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 </h2>
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext__ctor_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.#ctor*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext__ctor_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.#ctor*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext__ctor_Antlr4_Runtime_ParserRuleContext_System_Int32_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.#ctor(Antlr4.Runtime.ParserRuleContext,System.Int32)">
-  Query_specificationContext(ParserRuleContext, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93350"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Query_specificationContext(ParserRuleContext, int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93350"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -315,39 +322,9 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext__groupBys" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext._groupBys">
-  _groupBys
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93308"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public IList&lt;TSqlParser.Group_by_itemContext&gt; _groupBys</code></pre>
-  </div>
-
-
-
-
-  <h4 class="section">Field Value</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1">IList</a>&lt;<a class="xref" href="SQLParser.Parsers.TSql.TSqlParser.html">TSqlParser</a>.<a class="xref" href="SQLParser.Parsers.TSql.TSqlParser.Group_by_itemContext.html">Group_by_itemContext</a>&gt;</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext__group_by_item" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext._group_by_item">
-  _group_by_item
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93307"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">_group_by_item</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93307"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -375,9 +352,39 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
+  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext__groupBys" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext._groupBys">
+    <span dir="auto">_groupBys</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93308"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IList&lt;TSqlParser.Group_by_itemContext&gt; _groupBys</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1">IList</a>&lt;<a class="xref" href="SQLParser.Parsers.TSql.TSqlParser.html">TSqlParser</a>.<a class="xref" href="SQLParser.Parsers.TSql.TSqlParser.Group_by_itemContext.html">Group_by_itemContext</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_allOrDistinct" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.allOrDistinct">
-  allOrDistinct
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93300"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">allOrDistinct</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93300"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -406,8 +413,8 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_columns" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.columns">
-  columns
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93302"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">columns</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93302"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -436,8 +443,8 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_from" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.from">
-  from
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93304"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">from</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93304"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -466,8 +473,8 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_groupByAll" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.groupByAll">
-  groupByAll
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93306"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">groupByAll</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93306"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -496,8 +503,8 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_having" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.having">
-  having
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93309"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">having</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93309"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -526,8 +533,8 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_into" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.into">
-  into
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93303"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">into</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93303"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -556,8 +563,8 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_top" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.top">
-  top
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93301"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">top</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93301"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -586,8 +593,8 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_where" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.where">
-  where
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93305"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">where</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93305"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -618,11 +625,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 </h2>
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_RuleIndex_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.RuleIndex*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_RuleIndex_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.RuleIndex*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_RuleIndex" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.RuleIndex">
-  RuleIndex
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93354"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">RuleIndex</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93354"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -653,11 +660,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 </h2>
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_ALL_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.ALL*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_ALL_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.ALL*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_ALL" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.ALL">
-  ALL()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93341"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ALL()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93341"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -684,11 +691,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_ALL_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.ALL*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_ALL_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.ALL*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_ALL_System_Int32_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.ALL(System.Int32)">
-  ALL(int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93342"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ALL(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93342"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -720,11 +727,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_BY_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.BY*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_BY_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.BY*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_BY" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.BY">
-  BY()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93318"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BY()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93318"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -751,11 +758,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_COMMA_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.COMMA*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_COMMA_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.COMMA*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_COMMA" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.COMMA">
-  COMMA()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93346"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">COMMA()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93346"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -782,11 +789,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_COMMA_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.COMMA*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_COMMA_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.COMMA*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_COMMA_System_Int32_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.COMMA(System.Int32)">
-  COMMA(int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93347"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">COMMA(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93347"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -818,11 +825,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_DISTINCT_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.DISTINCT*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_DISTINCT_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.DISTINCT*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_DISTINCT" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.DISTINCT">
-  DISTINCT()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93345"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DISTINCT()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93345"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -849,11 +856,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_EnterRule_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.EnterRule*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_EnterRule_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.EnterRule*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_EnterRule_Antlr4_Runtime_Tree_IParseTreeListener_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.EnterRule(Antlr4.Runtime.Tree.IParseTreeListener)">
-  EnterRule(IParseTreeListener)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93355"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">EnterRule(IParseTreeListener)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93355"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -880,11 +887,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_ExitRule_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.ExitRule*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_ExitRule_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.ExitRule*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_ExitRule_Antlr4_Runtime_Tree_IParseTreeListener_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.ExitRule(Antlr4.Runtime.Tree.IParseTreeListener)">
-  ExitRule(IParseTreeListener)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93360"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ExitRule(IParseTreeListener)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93360"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -911,11 +918,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_FROM_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.FROM*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_FROM_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.FROM*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_FROM" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.FROM">
-  FROM()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93315"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FROM()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93315"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -942,11 +949,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_GROUP_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.GROUP*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_GROUP_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.GROUP*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_GROUP" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.GROUP">
-  GROUP()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93317"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GROUP()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93317"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -973,135 +980,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_HAVING_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.HAVING*"></a>
-
-  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_HAVING" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.HAVING">
-  HAVING()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93319"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public ITerminalNode HAVING()</code></pre>
-  </div>
-
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><span class="xref">ITerminalNode</span></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_INTO_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.INTO*"></a>
-
-  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_INTO" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.INTO">
-  INTO()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93314"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public ITerminalNode INTO()</code></pre>
-  </div>
-
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><span class="xref">ITerminalNode</span></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_SELECT_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.SELECT*"></a>
-
-  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_SELECT" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.SELECT">
-  SELECT()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93310"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public ITerminalNode SELECT()</code></pre>
-  </div>
-
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><span class="xref">ITerminalNode</span></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_WHERE_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.WHERE*"></a>
-
-  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_WHERE" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.WHERE">
-  WHERE()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93316"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public ITerminalNode WHERE()</code></pre>
-  </div>
-
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><span class="xref">ITerminalNode</span></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_group_by_item_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.group_by_item*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_group_by_item_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.group_by_item*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_group_by_item" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.group_by_item">
-  group_by_item()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93335"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">group_by_item()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93335"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1128,11 +1011,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_group_by_item_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.group_by_item*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_group_by_item_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.group_by_item*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_group_by_item_System_Int32_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.group_by_item(System.Int32)">
-  group_by_item(int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93338"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">group_by_item(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93338"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1164,11 +1047,73 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_search_condition_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.search_condition*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_HAVING_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.HAVING*" data-overload></a>
+
+  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_HAVING" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.HAVING">
+    <span dir="auto">HAVING()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93319"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ITerminalNode HAVING()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">ITerminalNode</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_INTO_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.INTO*" data-overload></a>
+
+  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_INTO" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.INTO">
+    <span dir="auto">INTO()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93314"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ITerminalNode INTO()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">ITerminalNode</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_search_condition_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.search_condition*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_search_condition" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.search_condition">
-  search_condition()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93329"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">search_condition()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93329"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1195,11 +1140,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_search_condition_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.search_condition*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_search_condition_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.search_condition*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_search_condition_System_Int32_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.search_condition(System.Int32)">
-  search_condition(int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93332"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">search_condition(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93332"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1231,11 +1176,42 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_select_list_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.select_list*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_SELECT_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.SELECT*" data-overload></a>
+
+  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_SELECT" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.SELECT">
+    <span dir="auto">SELECT()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93310"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ITerminalNode SELECT()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">ITerminalNode</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_select_list_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.select_list*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_select_list" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.select_list">
-  select_list()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93311"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">select_list()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93311"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1262,11 +1238,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_table_name_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.table_name*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_table_name_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.table_name*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_table_name" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.table_name">
-  table_name()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93323"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">table_name()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93323"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1293,11 +1269,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_table_sources_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.table_sources*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_table_sources_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.table_sources*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_table_sources" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.table_sources">
-  table_sources()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93326"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">table_sources()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93326"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1324,11 +1300,11 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
 
 
 
-  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_top_clause_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.top_clause*"></a>
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_top_clause_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.top_clause*" data-overload></a>
 
   <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_top_clause" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.top_clause">
-  top_clause()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93320"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">top_clause()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93320"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1342,6 +1318,37 @@ Class TSqlParser.Query_specificationContext  <a class="header-action link-second
   <h4 class="section">Returns</h4>
   <dl class="parameters">
     <dt><a class="xref" href="SQLParser.Parsers.TSql.TSqlParser.html">TSqlParser</a>.<a class="xref" href="SQLParser.Parsers.TSql.TSqlParser.Top_clauseContext.html">Top_clauseContext</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_WHERE_" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.WHERE*" data-overload></a>
+
+  <h3 id="SQLParser_Parsers_TSql_TSqlParser_Query_specificationContext_WHERE" data-uid="SQLParser.Parsers.TSql.TSqlParser.Query_specificationContext.WHERE">
+    <span dir="auto">WHERE()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/SQLParser/blob/master/SQLParser/Parsers/TSql/TSqlParser.cs/#L93316"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ITerminalNode WHERE()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">ITerminalNode</span></dt>
     <dd></dd>
   </dl>
 
