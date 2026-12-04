@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="5.0.1"></a>
+## [5.0.1](https://www.github.com/JaCraig/SQLParser/releases/tag/v5.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([71b5d5a](https://www.github.com/JaCraig/SQLParser/commit/71b5d5af7bde6dfbf665b23df572d8b28522c9e8))
+
+### Other
+
+* Merge pull request #129 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([ff90bbc](https://www.github.com/JaCraig/SQLParser/commit/ff90bbc57444f1e7583d6444985a616681edfdaf))
+* Change Dependabot workflow trigger to pull_request ([2e3e328](https://www.github.com/JaCraig/SQLParser/commit/2e3e328acbf607fa69b4beaf50bcf2a964c8c9f8))
+
 <a name="5.0.0"></a>
 ## [5.0.0](https://www.github.com/JaCraig/SQLParser/releases/tag/v5.0.0) (2026-11-15)
 
